@@ -1,8 +1,16 @@
-# Shot Sketch Board
+# Shot Sketch Board｜AI 分镜与视频交付工作台
 
-中文视频分镜脚本与横屏草图生产 Skill。
+把中文口播稿或视频 Brief 拆成剪辑和后期能执行的分镜。每个镜头写清时长、景别、素材来源和画面意图；需要 AI 素材时，再补首帧和图生视频提示词。交接到飞书时，保留草图与镜头的对应关系。
 
-它用于把文案、brief、口播稿或已有脚本表，整理成可交给编导、剪辑、后期和 AI 素材老师协作的生产表。核心产出包括分镜表、画面描述、AI 图片/视频提示词、草图索引、飞书协作交付文件。
+A Chinese-language storyboard workflow for turning scripts into shot lists, AI asset prompts, sketch indexes, and Feishu handoff files.
+
+## 先看一次交付
+
+- **分镜表**：台词、时长、景别、画面描述和后期备注。
+- **素材方案**：按镜头选择真人口播、真实录屏、动效或 AI 素材；按需提供中英文提示词和低保真草图。
+- **协作交付**：导出 Excel、草图包、镜头索引和 HTML。若飞书拦截粘贴的内联图片，可按镜头索引从草图包补回；这不是飞书自动同步。
+
+**看实现：** [分镜字段规范](shot-sketch-board/references/script-table-schema.md) · [飞书交接说明](shot-sketch-board/references/feishu-handoff.md) · [导出脚本](shot-sketch-board/scripts/export_feishu_handoff.py) · [分镜检查脚本](shot-sketch-board/scripts/qa_sketch_prompt_csv.py)
 
 ## 适用场景
 
