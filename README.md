@@ -12,6 +12,18 @@ A Chinese-language storyboard workflow for turning scripts into shot lists, AI a
 
 **看实现：** [分镜字段规范](shot-sketch-board/references/script-table-schema.md) · [飞书交接说明](shot-sketch-board/references/feishu-handoff.md) · [导出脚本](shot-sketch-board/scripts/export_feishu_handoff.py) · [分镜检查脚本](shot-sketch-board/scripts/qa_sketch_prompt_csv.py)
 
+### 30 秒分镜样例：AI 找资料为什么要保留出处？
+
+**输入 Brief（虚构演示）**：用一份自己写的示例文档，演示“回答看起来可信”和“原文确实支持结论”的差别。
+
+| 镜头 / 时长 | 台词或信息点 | 画面怎么拍 | 给剪辑的交接 |
+| --- | --- | --- | --- |
+| S01 · 0–5s | “同一句 AI 答案，你敢写进报告吗？” | 真人中景正视镜头，只在提问末尾做一次轻切近景。 | 原声开场；表情出来后再切画面。 |
+| S02 · 5–18s | 先给结论，再点开它引用的原文。 | 真实录屏显示自制示例文档，框出答案与来源不一致的一句。 | 录屏标为 S02；不生成仿 UI 草图。 |
+| S03 · 18–30s | “找到资料和证据支持，是两件事。” | 做一张两栏动效：结论放左边，原文放右边；最后回到真人。 | S03 用草图说明构图。若飞书粘贴没带上图片，按镜号在草图索引里找到文件，从图包补回。 |
+
+这是编导交接样例，不是已发布成片，也不保证不同飞书环境的粘贴行为。
+
 ## 适用场景
 
 - 真人口播、数字人口播、商单视频、AI 科技解说、产品教程、模型测评、Agent / Prompt / Workflow 类内容。
